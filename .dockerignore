@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.git
+.gitignore
+notebooks/
+data/
+screenshots/
+mlruns/
+.env
+*.ipynb_checkpoints
